@@ -56,7 +56,8 @@ it will look like the image below_
 
 ![](https://user-images.githubusercontent.com/10150440/228150517-5c68d079-d8ba-4051-8720-77eb6451e5ab.png)  
 
-Now add the following lines in the end of the .bashrc file  
+Now add the following lines in the end of the .bashrc file. **You should copy the environment variables from your system by printing the env variable in the terminal. The following command is valid only for my virtual box user. ** 
+
 `export SNPE_ROOT=/home/vboxuser/Downloads/snpe-2.7.0.4264`  
 `export ANDROID_NDK_ROOT=/home/vboxuser/Downloads/android-ndk-r17c`  
 `export TENSORFLOW_HOME=/home/vboxuser/.local/lib/python3.6/site-packages/tensorflow/`  
@@ -73,9 +74,12 @@ Now add the following lines in the end of the .bashrc file
 
 `export PYTHONPATH=/home/vboxuser/.local/lib/python3.6/site-packages/torch//dependencies/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:/home/vboxuser/.local/lib/python3.6/site-packages/torch//dependencies/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:`  
 
-You should copy the environment variables from your system by printing the env variable in the terminal.
 
+In the terminal it will look like the image below_
 
+![nano_bash](https://user-images.githubusercontent.com/10150440/228154011-ca1bad29-97cb-46b8-b3b1-765a35d45a6e.png)
+
+Now press `Ctrl+o` to write the changes then press `Enter` and press `Ctrl+x` to exit the editor.
 
 
 
