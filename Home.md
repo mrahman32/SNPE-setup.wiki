@@ -79,7 +79,7 @@ In the terminal it will look like the image below_
 
 ![nano_bash](https://user-images.githubusercontent.com/10150440/228154011-ca1bad29-97cb-46b8-b3b1-765a35d45a6e.png)
 
-Now press `Ctrl+o` to write the changes then press `Enter` and press `Ctrl+x` to exit the editor.
+Now press `Ctrl+o` to write the changes then press `Enter` and press `Ctrl+x` to exit the editor. This process will complete the SNPE setup in Ubuntu 18.04 with Python3.6
 
 
 
