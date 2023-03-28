@@ -32,7 +32,8 @@ After that, install these libraries one by one using pip3_
 
 # Setup Environment Variables
 The official [Website](https://developer.qualcomm.com/software/qualcomm-neural-processing-sdk/getting-started) for setting up the environment variables will work for the current terminal session. Following the Getting Started Section will update all the environment variables.
-The Update env variables are listed below_
+The updated env variables are listed below_
+* $ANDROID_NDK_ROOT
 * $SNPE_ROOT
 * $PATH
 * $LD_LIBRARY_PATH
@@ -45,3 +46,38 @@ The Update env variables are listed below_
 But, to make the env variables available to system-wide, we have to print all the environment variables and find the specific variables from the terminal and add the variables in the ~/.bashrc file. 
 
 To print the variables, we can use the `printenv` command in the terminal; It will print all the environment variables.
+![printenv](https://user-images.githubusercontent.com/10150440/228147417-54a053cf-8243-4de3-ae86-8948d3570dd5.png)
+
+From the terminal, we have to copy the listed environment variables and write them out in the ~/.bashrc file
+To open the file write the command in the terminal -  
+ 
+`$ sudo nano ~/.bashrc`  
+it will look like the image below_
+
+![](https://user-images.githubusercontent.com/10150440/228150517-5c68d079-d8ba-4051-8720-77eb6451e5ab.png)  
+
+Now add the following lines in the end of the .bashrc file  
+`export SNPE_ROOT=/home/vboxuser/Downloads/snpe-2.7.0.4264`  
+`export ANDROID_NDK_ROOT=/home/vboxuser/Downloads/android-ndk-r17c`  
+`export TENSORFLOW_HOME=/home/vboxuser/.local/lib/python3.6/site-packages/tensorflow/`  
+`export TFLITE=/home/vboxuser/.local/lib/python3.6/site-packages/tflite/`  
+`export ONNX_HOME=/home/vboxuser/.local/lib/python3.6/site-packages/onnx/`  
+`export PYTORCH_HOME=/home/vboxuser/.local/lib/python3.6/site-packages/torch/`  
+`export SNPE_UDO_ROOT=/home/vboxuser/Downloads/snpe-2.7.0.4264/share/SnpeUdo/`  
+
+`export PATH=/home/vboxuser/Downloads/snpe-2.7.0.4264/bin/x86_64-linux-clang:/home/vboxuser/Downloads/snpe-2.7.0.4264/bin/x86_64-linux-clang:/home/vboxuser/Downloads/snpe-2.7.0.4264/bin/x86_64-linux-clang:/home/vboxuser/Downloads/snpe-2.7.0.4264/bin/x86_64-linux-clang:/home/vboxuser/Downloads/snpe-2.7.0.4264/bin/x86_64-linux-clang:/home/vboxuser/Downloads/snpe-2.7.0.4264/bin/x86_64-linux-clang:/home/vboxuser/Downloads/snpe-2.7.0.4264/bin/x86_64-linux-clang:/home/vboxuser/Downloads/snpe-2.7.0.4264/bin/x86_64-linux-clang:/home/vboxuser/Downloads/snpe-2.7.0.4264/bin/x86_64-linux-clang:/home/vboxuser/Downloads/snpe-2.7.0.4264/bin/x86_64-linux-clang:$PATH`  
+
+
+`export LD_LIBRARY_PATH=/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/x86_64-linux-clang:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/x86_64-linux-clang:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/x86_64-linux-clang:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/x86_64-linux-clang:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/x86_64-linux-clang:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/x86_64-linux-clang:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/x86_64-linux-clang:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/x86_64-linux-clang:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/x86_64-linux-clang:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/x86_64-linux-clang:`  
+
+
+`export PYTHONPATH=/home/vboxuser/.local/lib/python3.6/site-packages/torch//dependencies/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:/home/vboxuser/.local/lib/python3.6/site-packages/torch//dependencies/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/alexnet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/models/lenet/scripts:/home/vboxuser/Downloads/snpe-2.7.0.4264/lib/python:`  
+
+You should copy the environment variables from your system by printing the env variable in the terminal.
+
+
+
+
+
+
+
